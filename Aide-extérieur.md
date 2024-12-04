@@ -1,1 +1,0 @@
-je n'ai pas utilsé d'IA pour un travail aussi simple l'utilisation de la documentation et du forum comme StockOverflow est suffisant pour un travail aussi simple, ce n'est que de la manipulation de tableau
